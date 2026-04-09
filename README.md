@@ -24,6 +24,4 @@ QuickChatt is a full-stack real-time chat application built using the MERN stack
 | Realtime   | Socket.IO              |
 | Auth       | JWT (JSON Web Token)   |
 
----
 
-## 📁 Project Structure
